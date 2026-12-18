@@ -98,14 +98,14 @@ class $modify(MaxFramePlayLayer, PlayLayer) {
 class $modify(MaxFrameGameLayer, GJBaseGameLayer) {
     void update(float dt) {
         GJBaseGameLayer::update(dt);
-        if (g_session.layer == static_cast<PlayLayer*>(this)) {
+        if (static_cast<GJBaseGameLayer*>(g_session.layer) == this) {
             ++g_session.frame;
             g_session.refresh();
         }
     }
 
     void handleButton(bool down, int button, bool isPlayer1) {
-        if (g_session.layer == static_cast<PlayLayer*>(this)) {
+        if (static_cast<GJBaseGameLayer*>(g_session.layer) == this) {
             g_session.record(down, button, isPlayer1);
         }
         GJBaseGameLayer::handleButton(down, button, isPlayer1);
