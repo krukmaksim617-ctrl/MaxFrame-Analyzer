@@ -1,0 +1,11 @@
+{
+  "geode": "6.0.0",
+  "gd": {
+    "win": "2.2091"
+  },
+  "id": "krukmaksim.maxframe-analyzer",
+  "name": "MaxFrame Analyzer",
+  "version": "0.1.0",
+  "developer": "MaxFrame",
+  "description": "Records gameplay inputs and analyzes frame windows."
+}
