@@ -3,9 +3,21 @@
   "gd": {
     "win": "2.2091"
   },
+  "version": "0.3.0",
   "id": "krukmaksim.maxframe-analyzer",
   "name": "MaxFrame Analyzer",
-  "version": "0.2.0",
   "developer": "MaxFrame",
-  "description": "Records Geometry Dash jump inputs and analyzes frame windows."
+  "description": "Frame window tracking, HUD visualization, click analysis and precision tools for Geometry Dash.",
+  "early-load": false,
+  "tags": [
+    "utility",
+    "gameplay",
+    "customization"
+  ],
+  "dependencies": {
+    "geode.node-ids": ">=1.24.0-beta.1"
+  },
+  "links": {
+    "source": "https://github.com/krukmaksim617-ctrl/MaxFrame-Analyzer"
+  }
 }

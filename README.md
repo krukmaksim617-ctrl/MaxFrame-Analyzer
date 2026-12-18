@@ -1,21 +1,31 @@
 # MaxFrame Analyzer
 
-A Windows Geode mod project targeting Geometry Dash **2.2091**.
+A Geometry Dash Geode mod based on the MIT-licensed Frame Window Counter project by hyper-5.
 
-## Current status
+## Features
+- Real-time frame-window tracking and visual markers.
+- HUD counters and customizable window labels.
+- Configurable sound effects.
+- Frame-action editor with import/export support for supported macro formats.
+- Dual-player controls and frame timeline.
+- Precision ($L^*$) calculation tools and settings.
+- Per-level data persistence and autosaves.
 
-The repository now contains the Geode project skeleton, manifest, CMake configuration, and a GitHub Actions workflow intended to build a Windows `.geode` artifact.
+## Compatibility
+- Geometry Dash 2.2091 (Windows)
+- Geode SDK 6.1.0+
+- Requires the `geode.node-ids` dependency (Geode will prompt to install it).
 
-**This is not yet the finished mod.** The pause-menu button, input recording, frame-window scan, playback visuals, sound, and level statistics still need implementation and testing in Geometry Dash.
+## Install
+1. Download the latest `MaxFrame-Analyzer-Windows` artifact from the repository's GitHub Actions run.
+2. Put the `.geode` file in your Geometry Dash `geode/mods` folder.
+3. Start Geometry Dash and enable the mod in Geode.
 
 ## Build
+GitHub Actions builds the Windows `.geode` package automatically on pushes to `main`.
 
-The workflow is in [`.github/workflows/build.yml`](.github/workflows/build.yml). When GitHub Actions runs successfully, its `.geode` package will be available under the workflow run's **Artifacts** section.
+## Upstream attribution
+The frame-window tracking, UI, file handling, audio, and precision-calculation implementation is adapted from:
+https://github.com/hyper-5/frame-window-counter
 
-## Planned features
-
-- RECORDING / STARTING control in the pause menu.
-- Timestamped press/release recording, including practice mode and Frame Stepper.
-- Independent frame-window categories: 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 12, and 15 frames.
-- Analysis playback with circle indicators, frame counter, and sound.
-- Return to pause menu and show full run statistics.
+The upstream MIT license and copyright notice are included in `LICENSE`.
