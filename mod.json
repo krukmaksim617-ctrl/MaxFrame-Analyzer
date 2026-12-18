@@ -1,11 +1,11 @@
 {
-  "geode": "6.0.0",
+  "geode": "6.1.0",
   "gd": {
     "win": "2.2091"
   },
   "id": "krukmaksim.maxframe-analyzer",
   "name": "MaxFrame Analyzer",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "developer": "MaxFrame",
-  "description": "Records gameplay inputs and analyzes frame windows."
+  "description": "Records Geometry Dash jump inputs and analyzes frame windows."
 }
